@@ -1,0 +1,14 @@
+# Secrets and local environments
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Test and Streamlit artefacts
+.pytest_cache/
+.streamlit/secrets.toml
+
+# OS / editor files
+.DS_Store
+.vscode/settings.json
